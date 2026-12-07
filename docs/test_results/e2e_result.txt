@@ -1,0 +1,7 @@
+Real-browser E2E (Playwright/Chromium) against live FastAPI + Vite, seeded SQLite DB:
+PASS redirect to login | PASS invalid login message | PASS login -> dashboard | PASS add expense visible
+PASS search filters to 1 row | PASS edit expense amount | PASS delete expense -> empty state
+PASS add income visible | PASS budget cards render | PASS create budget
+PASS CSV export downloads with header+rows | PASS AI answer uses real data | PASS RAG/tool trace shown
+PASS profile saved + dark mode applied | PASS mobile hamburger visible | PASS after logout protected route redirects
+16/16 E2E checks passed (only console error: the intentional wrong-password 401)

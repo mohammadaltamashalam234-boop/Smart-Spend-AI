@@ -1,0 +1,20 @@
+# secrets
+.env
+*.pem
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.db
+# node
+node_modules/
+frontend/dist/
+# editors / os
+.idea/
+.DS_Store
+.vscode/*
+!.vscode/tasks.json
+.venv/
+backend/smartspend.db

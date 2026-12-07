@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Run SmartSpend AI", "type": "shell", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ${workspaceFolder}/start.ps1", "problemMatcher": [], "group": { "kind": "build", "isDefault": true } },
+    { "label": "SmartSpend AI (hot-reload dev)", "type": "shell", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ${workspaceFolder}/start.ps1 -Dev", "problemMatcher": [] },
+    { "label": "Run all tests", "type": "shell", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ${workspaceFolder}/start.ps1 -Test", "problemMatcher": [], "group": "test" }
+  ]
+}

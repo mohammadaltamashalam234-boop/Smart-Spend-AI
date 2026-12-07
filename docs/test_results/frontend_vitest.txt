@@ -1,0 +1,18 @@
+ ✓ src/test/app.test.jsx > routing & auth > redirects anonymous users from a protected route to the login page
+ ✓ src/test/app.test.jsx > routing & auth > shows inline validation errors and does not call the API on empty submit
+ ✓ src/test/app.test.jsx > routing & auth > logs in successfully, stores the token and opens the dashboard
+ ✓ src/test/app.test.jsx > routing & auth > shows the server error for invalid credentials
+ ✓ src/test/app.test.jsx > routing & auth > register form enforces password strength client-side
+ ✓ src/test/app.test.jsx > expenses page > renders fetched expenses and totals
+ ✓ src/test/app.test.jsx > expenses page > shows an empty state when there are no expenses
+ ✓ src/test/app.test.jsx > expenses page > validates the add-expense form before sending
+ ✓ src/test/app.test.jsx > shared UI components > renders StatCard, EmptyState and ProgressBar
+ ✓ src/test/utils.test.js > validation helpers > validates emails
+ ✓ src/test/utils.test.js > validation helpers > enforces password strength
+ ✓ src/test/utils.test.js > validation helpers > validates amounts
+ ✓ src/test/utils.test.js > validation helpers > required trims whitespace
+ ✓ src/test/utils.test.js > format helpers > formats money in the user currency
+ ✓ src/test/utils.test.js > format helpers > parses month input
+ ✓ src/test/utils.test.js > format helpers > formats dates
+ Test Files  2 passed (2)
+      Tests  16 passed (16)
